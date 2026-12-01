@@ -25,10 +25,24 @@ window.EDUCATION = [
       'Signal Processing',
       'Computer Systems',
       'Introduction to Machine Learning',
+      'Artificial Intelligence',
       'Probability and Statistics',
+      'Stochastic Processes',
       'Software Construction',
+      'Object-Oriented Programming',
+      'Introduction to Programming',
+      'Advanced Information, Computation, Communication I',
+      'Advanced Information, Computation, Communication II',
+      'Analysis I',
+      'Analysis II',
       'Analysis III',
-      'Analysis IV'
+      'Analysis IV',
+      'Linear Algebra',
+      'Mechanics',
+      'General Physics: Electromagnetism',
+      'Introduction to Bioelectronics',
+      'Introduction to Neurobiology',
+      'Behavioral and Cognitive Neuroscience'
     ]
   }
 ];
