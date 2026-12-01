@@ -33,7 +33,12 @@
           </span>
           <span class="coursework-toggle">Coursework<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg></span>
         </summary>
-        <ul class="course-list">${degree.coursework.map(course => `<li>${escape(course)}</li>`).join('')}</ul>
+        <div class="course-groups">${degree.coursework.map(group => `
+          <section class="course-group">
+            <h4>${escape(group.topic)}</h4>
+            <ul class="course-list" role="list">${group.courses.map(course => `<li>${escape(course)}</li>`).join('')}</ul>
+          </section>`).join('')}
+        </div>
       </details>
     </li>`;
   }

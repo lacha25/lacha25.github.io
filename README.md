@@ -8,7 +8,7 @@ Edit the files in the repository root:
 
 - `index.html` — page structure and metadata.
 - `styles.css` — typography and layout.
-- `content.js` — projects, links, degrees, and expandable coursework lists.
+- `content.js` — projects, links, degrees, and coursework grouped by topic.
 - `app.js` — navigation, About and Contact.
 - `room-particles.js` — the interactive particle room.
 

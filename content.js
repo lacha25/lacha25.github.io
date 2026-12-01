@@ -5,14 +5,24 @@ window.EDUCATION = [
     dates: '2025–2028 · In progress',
     note: 'Minor in Neural Information Processing.',
     coursework: [
-      'Advanced Machine Learning',
-      'Probabilistic Artificial Intelligence',
-      'Algorithmic Foundations of Data Science',
-      'Big Data',
-      'High-Dimensional Statistics',
-      'Large-Scale AI Engineering',
-      'Introduction to Neuroinformatics',
-      'Translational Neuromodeling'
+      {
+        topic: 'Maths',
+        courses: ['High-Dimensional Statistics']
+      },
+      {
+        topic: 'Computer science',
+        courses: [
+          'Advanced Machine Learning',
+          'Probabilistic Artificial Intelligence',
+          'Algorithmic Foundations of Data Science',
+          'Big Data',
+          'Large-Scale AI Engineering'
+        ]
+      },
+      {
+        topic: 'Neuroscience',
+        courses: ['Introduction to Neuroinformatics', 'Translational Neuromodeling']
+      }
     ]
   },
   {
@@ -21,28 +31,41 @@ window.EDUCATION = [
     dates: '2022–2025',
     note: 'Including a computer science exchange at the University of Sydney.',
     coursework: [
-      'Algorithms I',
-      'Signal Processing',
-      'Computer Systems',
-      'Introduction to Machine Learning',
-      'Artificial Intelligence',
-      'Probability and Statistics',
-      'Stochastic Processes',
-      'Software Construction',
-      'Object-Oriented Programming',
-      'Introduction to Programming',
-      'Advanced Information, Computation, Communication I',
-      'Advanced Information, Computation, Communication II',
-      'Analysis I',
-      'Analysis II',
-      'Analysis III',
-      'Analysis IV',
-      'Linear Algebra',
-      'Mechanics',
-      'General Physics: Electromagnetism',
-      'Introduction to Bioelectronics',
-      'Introduction to Neurobiology',
-      'Behavioral and Cognitive Neuroscience'
+      {
+        topic: 'Maths',
+        courses: [
+          'Analysis I',
+          'Analysis II',
+          'Analysis III',
+          'Analysis IV',
+          'Linear Algebra',
+          'Probability and Statistics',
+          'Stochastic Processes'
+        ]
+      },
+      {
+        topic: 'Computer science',
+        courses: [
+          'Introduction to Programming',
+          'Object-Oriented Programming',
+          'Software Construction',
+          'Algorithms I',
+          'Computer Systems',
+          'Advanced Information, Computation, Communication I',
+          'Advanced Information, Computation, Communication II',
+          'Introduction to Machine Learning',
+          'Artificial Intelligence',
+          'Signal Processing'
+        ]
+      },
+      {
+        topic: 'Physics',
+        courses: ['Mechanics', 'General Physics: Electromagnetism', 'Introduction to Bioelectronics']
+      },
+      {
+        topic: 'Neuroscience',
+        courses: ['Introduction to Neurobiology', 'Behavioral and Cognitive Neuroscience']
+      }
     ]
   }
 ];
