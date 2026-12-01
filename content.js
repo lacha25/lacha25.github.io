@@ -7,14 +7,13 @@ window.EDUCATION = [
     coursework: [
       {
         topic: 'Maths',
-        courses: ['High-Dimensional Statistics']
+        courses: ['High-Dimensional Statistics', 'Algorithmic Foundations of Data Science']
       },
       {
         topic: 'Computer science',
         courses: [
           'Advanced Machine Learning',
           'Probabilistic Artificial Intelligence',
-          'Algorithmic Foundations of Data Science',
           'Big Data',
           'Large-Scale AI Engineering'
         ]
