@@ -22,8 +22,37 @@
     return `<div class="tool-list">${slugs.map(([slug,name])=>`<img src="./assets/tools/${slug}.svg" alt="${escape(name)}" height="22" loading="lazy" />`).join('')}</div>`;
   }
 
+  function degreeMarkup(degree) {
+    return `<li>
+      <details class="degree">
+        <summary>
+          <span class="degree-info">
+            <strong>${escape(degree.institution)} · ${escape(degree.title)}</strong>
+            <span class="dates">${escape(degree.dates)}</span>
+            <span class="degree-note">${escape(degree.note)}</span>
+          </span>
+          <span class="coursework-toggle">Coursework<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg></span>
+        </summary>
+        <ul class="course-list">${degree.coursework.map(course => `<li>${escape(course)}</li>`).join('')}</ul>
+      </details>
+    </li>`;
+  }
+
   function aboutMarkup() {
-    return `<h2 id="panel-title" tabindex="-1">About</h2><p class="about-body">I’m an MSc Data Science student at ETH Zurich, with a minor in Neural Information Processing. I’m interested in how brains learn, how we can make sense of neural data, and neurotechnology.</p><p class="about-body">Outside of code, there’s usually a badminton racket, a piano, or a chessboard somewhere nearby.</p><h3 class="section-title">Education</h3><ol class="timeline"><li><strong>ETH Zurich · MSc Data Science</strong><span class="dates">2025–2028 · In progress</span><p>Minor in Neural Information Processing.</p></li><li><strong>EPFL · BSc Computer Science</strong><span class="dates">2022–2025</span><p>Including a computer science exchange at the University of Sydney.</p></li></ol><h3 class="section-title">Experience</h3><ol class="timeline"><li><strong>Institute of Neuroinformatics</strong><span class="dates">Research intern · February–July 2026</span><p>Neural spike data, spiking representations, and temporal decoding.</p></li><li><strong>University of Sydney</strong><span class="dates">Research intern, signal analysis · 2024–2025</span><p>Signal-processing pipelines, time-resolved classifiers, and representational similarity analysis.</p></li><li><strong>EPFL</strong><span class="dates">Teaching assistant · 2023–2024</span><p>First-year sessions in linear algebra and information, computation, and communication.</p></li></ol><h3 class="section-title">Tools</h3>${toolMarkup([['python','Python'],['numpy','NumPy'],['pandas','Pandas'],['c','C'],['java','Java'],['scala','Scala'],['sql','SQL'],['julia','Julia']])}${toolMarkup([['pytorch','PyTorch'],['sklearn','Sklearn'],['pynest','PyNEST']])}`;
+    return `<h2 id="panel-title" tabindex="-1">About</h2>
+      <p class="about-body">I’m an MSc Data Science student at ETH Zurich, with a minor in Neural Information Processing. I’m interested in how brains learn, how we can make sense of neural data, and neurotechnology.</p>
+      <p class="about-body">Outside of code, there’s usually a badminton racket, a piano, or a chessboard somewhere nearby.</p>
+      <h3 class="section-title">Education</h3>
+      <ol class="timeline education">${window.EDUCATION.map(degreeMarkup).join('')}</ol>
+      <h3 class="section-title">Experience</h3>
+      <ol class="timeline">
+        <li><strong>Institute of Neuroinformatics</strong><span class="dates">Research intern · February–July 2026</span><p>Neural spike data, spiking representations, and temporal decoding.</p></li>
+        <li><strong>University of Sydney</strong><span class="dates">Research intern, signal analysis · 2024–2025</span><p>Signal-processing pipelines, time-resolved classifiers, and representational similarity analysis.</p></li>
+        <li><strong>EPFL</strong><span class="dates">Teaching assistant · 2023–2024</span><p>First-year sessions in linear algebra and information, computation, and communication.</p></li>
+      </ol>
+      <h3 class="section-title">Tools</h3>
+      ${toolMarkup([['python','Python'],['numpy','NumPy'],['pandas','Pandas'],['c','C'],['java','Java'],['scala','Scala'],['sql','SQL'],['julia','Julia']])}
+      ${toolMarkup([['pytorch','PyTorch'],['sklearn','Sklearn'],['pynest','PyNEST']])}`;
   }
 
   function contactMarkup() {

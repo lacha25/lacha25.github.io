@@ -1,3 +1,38 @@
+window.EDUCATION = [
+  {
+    institution: 'ETH Zurich',
+    title: 'MSc Data Science',
+    dates: '2025–2028 · In progress',
+    note: 'Minor in Neural Information Processing.',
+    coursework: [
+      'Advanced Machine Learning',
+      'Probabilistic Artificial Intelligence',
+      'Algorithmic Foundations of Data Science',
+      'Big Data',
+      'High-Dimensional Statistics',
+      'Large-Scale AI Engineering',
+      'Introduction to Neuroinformatics',
+      'Translational Neuromodeling'
+    ]
+  },
+  {
+    institution: 'EPFL',
+    title: 'BSc Computer Science',
+    dates: '2022–2025',
+    note: 'Including a computer science exchange at the University of Sydney.',
+    coursework: [
+      'Algorithms I',
+      'Signal Processing',
+      'Computer Systems',
+      'Introduction to Machine Learning',
+      'Probability and Statistics',
+      'Software Construction',
+      'Analysis III',
+      'Analysis IV'
+    ]
+  }
+];
+
 window.PORTFOLIO = {
   neuro: {
     title: 'Neuroscience', accent: '#d3aec9',
